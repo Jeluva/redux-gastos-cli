@@ -1,0 +1,12 @@
+{
+  "name": "redux-gastos-cli",
+  "version": "1.0.0",
+  "description": "CLI de gastos personales cuyo estado se maneja con Redux Toolkit",
+  "type": "module",
+  "bin": { "gastos": "src/cli.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.0"
+  }
+}
